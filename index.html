@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>fresh.mart - Grocery Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-icon">🛒</span>
+        <span class="logo-text">fresh<span class="dot">.</span>mart</span>
+      </div>
+
+      <div class="search-area">
+        <span class="delivery-badge">📍 Delivering to: Hyderabad</span>
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Search products...">
+        </div>
+      </div>
+
+      <div class="cart-icon">
+        <span>🛍️</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CATEGORY FILTER ===== -->
+  <section class="category-section">
+    <div class="category-scroll" id="categoryFilter">
+      <!-- Categories injected by JS -->
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT GRID ===== -->
+  <main class="main-content">
+    <div class="product-grid" id="productGrid">
+      <!-- Products injected by JS -->
+    </div>
+    <div id="noProducts" class="no-products" style="display: none;">No products found.</div>
+  </main>
+
+  <!-- ===== CART SUMMARY ===== -->
+  <footer class="cart-summary" id="cartSummary">
+    <div class="summary-content">
+      <div class="summary-info">
+        <span>🛒 Items: <strong id="totalItems">0</strong></span>
+        <span>₹ <strong id="totalPrice">0.00</strong></span>
+      </div>
+      <button id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
